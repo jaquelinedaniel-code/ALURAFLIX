@@ -1,0 +1,15 @@
+body{
+    background-color: #adffff
+    colorhsl(65, 100%, 89%)
+}
+header{
+    border-bottom : solid 2px rgb(62, 6, 6)
+    padding 20px
+    font-size 35px
+    color #ffffff
+
+}
+
+h1{
+    color:rgb(147, 147, 221)
+}
